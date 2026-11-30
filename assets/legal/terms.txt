@@ -1,0 +1,24 @@
+Last updated November 30, 2026
+# Introduction
+These terms govern use of Prism Breaker, published by {{publisher}}.
+# Acceptance of terms
+By using the game, you agree to these terms to the extent permitted by applicable law. If you do not agree, discontinue use.
+# Game usage
+You may install and play the game for personal use. Play is offline and levels can be replayed.
+# Intellectual property
+The game name, branding and original assets belong to their respective rights holders. Third-party components are governed by their respective licenses. Any separate license granted with the source code remains applicable to that code.
+# User responsibilities
+You are responsible for using the game lawfully and protecting access to your device. Send only information you are authorized to share when contacting support.
+# Acceptable use
+Do not distribute copies that impersonate the publisher or misrepresent affiliation. Do not use the game or its support channels to infringe others' rights or violate applicable law.
+# Application availability
+The publisher may change, update or discontinue distribution. A particular version may be incompatible with some devices or operating systems. Local progress can be lost if app data is removed or the device is replaced.
+# Limitation of liability
+To the extent permitted by applicable law, the publisher is not liable for indirect or consequential loss arising from use of the game. These terms do not limit any right or liability that cannot lawfully be limited.
+# Disclaimer
+The game is supplied as available, subject to applicable statutory rights. The publisher does not guarantee uninterrupted use or compatibility with every device.
+# Changes to terms
+Revised terms will show a new date. Where required, the publisher will provide additional notice.
+# Contact information
+Publisher: {{publisher}}
+Support: {{support}}

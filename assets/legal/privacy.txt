@@ -1,0 +1,28 @@
+Last updated November 30, 2026
+# Introduction
+This policy describes how Prism Breaker, published by {{publisher}}, handles information.
+# Information collected
+Prism Breaker stores your completed levels, best score, and sound, music and vibration preferences on your device. If you voluntarily email support, the publisher receives your email address and the information you choose to include.
+# Information not collected
+The game does not ask for accounts, passwords, location, contacts, photos, payment information, advertising identifiers, or device identifiers. It does not transmit gameplay records to the publisher.
+# Local game progress storage
+The app stores progress and preferences in Android app-private storage. Unlocks are derived from completed levels. An unfinished attempt remains in memory and ends if Android terminates the process. Android backup and device transfer for this app are disabled in the Android configuration.
+# Device permissions
+Gameplay does not require runtime permissions. Optional vibration uses Android's standard haptic feedback. The support feature asks Android to open your chosen mail app.
+# Third-party services
+The game bundles Flutter and its local storage dependency. Neither is configured as a remote service in the app. Your chosen email provider handles a message according to its own terms and privacy policy if you choose to send it.
+# Advertising and analytics
+The app includes no ads, analytics SDKs or tracking.
+# Data sharing
+The app does not send your game data to third parties. Support correspondence may be accessed by people or email providers needed to respond, or disclosed when legally required.
+# Data security
+Android app-private storage isolates game data from ordinary apps. Device security settings protect access to your device. Avoid including sensitive personal information in support email.
+# Children's privacy
+Gameplay does not request children's personal information. If you believe a child has emailed personal information, contact the publisher to request deletion. A parent or guardian should handle support correspondence for children.
+# Data retention and deletion
+Progress stays on your device until you reset it, clear app storage or uninstall. Reset Progress clears scores and levels while preserving preferences. Support correspondence is kept as needed to handle your request or meet legal obligations. You may contact the publisher to request deletion.
+# Policy changes
+The publisher may revise this policy. The date above identifies the current version. Updates may appear in the app and on the publicly hosted policy page.
+# Contact information
+Publisher: {{publisher}}
+Support: {{support}}

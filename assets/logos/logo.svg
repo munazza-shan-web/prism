@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" role="img" aria-label="Prism Breaker logo">
+<g transform="translate(281 0) scale(.588) translate(-225 -250)">
+<g fill="#57f5da"><rect x="244" y="275" width="158" height="73" rx="20"/><rect x="244" y="375" width="158" height="73" rx="20"/><rect x="351" y="625" width="349" height="44" rx="22"/></g>
+<g fill="#ada3ff"><rect x="428" y="275" width="158" height="73" rx="20"/><rect x="612" y="275" width="158" height="73" rx="20"/><path d="m465 378 68 -7 -23 54z m173 1 48 33 -24 56z m108 45 27 25 -46 23z"/></g>
+<circle cx="578" cy="468" r="45" fill="#f0ffff"/></g>
+<text x="450" y="336" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="81" fill="#eef5ff">PRISM BREAKER</text>
+<rect x="355" y="373" width="190" height="7" rx="4" fill="#57f5da"/></svg>
